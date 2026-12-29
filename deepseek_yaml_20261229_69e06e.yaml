@@ -1,8 +1,0 @@
-dependencies:
-  flutter:
-    sdk: flutter
-  extract_text: ^0.6.0
-  flutter_tts: ^4.2.0
-  file_picker: ^8.0.0
-  permission_handler: ^11.3.0
-  whisper_kit: ^1.0.0   # verify latest version
