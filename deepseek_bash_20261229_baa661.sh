@@ -1,2 +1,0 @@
-flutter create tts_reader
-cd tts_reader
