@@ -1,7 +1,0 @@
-dependencies:
-  flutter_tts: ^4.2.3          # TTS engine
-  audio_service: ^0.18.x        # Background playback + lock screen controls
-  extract_text: ^0.0.1          # PDF/DOCX/TXT extraction
-  flutter_speech_to_text: ^1.2.1 # Speech-to-text
-  file_picker: ^8.0.0           # File selection
-  permission_handler: ^11.3.0   # Permission management
