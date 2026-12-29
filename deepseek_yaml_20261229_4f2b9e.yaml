@@ -1,0 +1,25 @@
+name: tts_reader
+description: Text-to-speech reader with PDF upload, background playback, and speech-to-text.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.3
+  audio_service: ^0.18.13
+  audio_session: ^0.1.21
+  extract_text: ^0.0.1
+  file_picker: ^8.0.0
+  permission_handler: ^11.3.0
+  speech_to_text: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

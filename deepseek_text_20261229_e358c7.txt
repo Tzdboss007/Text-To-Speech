@@ -1,0 +1,14 @@
+tts_reader/
+├── pubspec.yaml
+├── codemagic.yaml
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── lib/
+│   ├── main.dart
+│   └── audio_handler.dart
+└── android/
+    └── app/
+        └── src/
+            └── main/
+                └── AndroidManifest.xml
