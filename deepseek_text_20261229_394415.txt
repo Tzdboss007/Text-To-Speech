@@ -1,0 +1,3 @@
+lib/
+  main.dart           # UI + init
+  audio_handler.dart  # TtsAudioHandler
